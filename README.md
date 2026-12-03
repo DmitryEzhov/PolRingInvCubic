@@ -54,10 +54,14 @@ $$
   10 generators in `W12_polys.txt`
 
 
-**72 syzygies:** in `syzygies.tex`
+**119 syzygies:** in `syzygies.tex`
 
 
-**Open questions:** completeness and hsop
+**hsop:**
+
+$$
+(g,\, h,\, n-m,\, K_{52}+K_{25},\, J_3,\, W_6,\, W_{8,12,6}+W_{8,6,12},\, W_{12,10,17}+K_{25}^4+(m+n)^{12})
+$$
 
 
 **Link:** [Preprint](https://zenodo.org/records/24284862)
