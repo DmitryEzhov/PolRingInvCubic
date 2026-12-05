@@ -1,14 +1,4 @@
 % syzygies.tex
-% Внешнее приложение к статье: явные минимальные соотношения (syzygy)
-% между образующими кольца инвариантов R^{(3)} степеней 4..12.
-% Всего 119 соотношений: mu_4=1, mu_5=0, mu_6=7, mu_7=0, mu_8=22, mu_9=10, mu_10=32,
-% mu_11=17, mu_12=30.
-% Все соотношения проверены точно над Z (раскрытие произведений образующих,
-% приведение по мономам); размерности ядер на каждой степени согласованы
-% с рядом Гильберта: dim ker_d = fm(d) - H_d, где fm(d) -- число свободных
-% мономов степени d, H_d -- значения ряда Гильберта статьи
-% (H_4..H_12 = 55, 112, 217, 397, 694, 1166, 1886, 2963, 4538).
-%
 % External appendix to the article: explicit minimal relations (syzygies)
 % between the generators of the ring of invariants R^{(3)} of degrees 4..12.
 % In total 119 relations: mu_4=1, mu_5=0, mu_6=7, mu_7=0, mu_8=22, mu_9=10, mu_10=32,
@@ -16,20 +6,21 @@
 % All relations are verified exactly over Z (expansion of products of generators,
 % reduction over monomials); the dimensions of the kernels at each degree are consistent
 % with the Hilbert series: dim ker_d = fm(d) - H_d, where fm(d) is the number of free
-% monomials
+% monomials and H_d are the values of the Hilbert series of the article
+% (H_4..H_12 = 55, 112, 217, 397, 694, 1166, 1886, 2963, 4538).
 
-\section*{Обозначения}
+\section*{Notation}
 
-Переменные в порядке $f,a,c,b,e,d,g,n,m,h$; биградуировка переменных:
+The variables are in the order $f,a,c,b,e,d,g,n,m,h$; the bidegree of the variables:
 \[
 (f,a,c,b,e,d,g,n,m,h)\colon\ (0,0),(1,0),(0,1),(2,0),(1,1),(0,2),(3,0),(2,1),(1,2),(0,3).
 \]
-Система из 29 образующих степеней \(\leq\)8 (k-степень и биградуировка):
+System of 29 generators of degrees $\leq$8 (k-degree and bidegree):
 
 \begin{center}
 \begin{tabular}{lcc}
 \hline
-Образующая & k-степень & биградуировка \\
+Generator & k-degree & bidegree \\
 \hline
 $g$ & 1 & $(3,0)$ \\
 $n$ & 1 & $(2,1)$ \\
@@ -64,44 +55,44 @@ $W^{(8)}_{12,6}$ & 8 & $(12,6)$ \\
 \end{tabular}
 \end{center}
 
-Две квинтики биградуировки $(6,6)$ различаются штрихом: $W^{(5)}_{6,6}$ и
-$W'^{(5)}_{6,6}$ (это разные многочлены, обе биградуировки совпадают).
+The two quintics of bidegree $(6,6)$ are distinguished by a prime: $W^{(5)}_{6,6}$ and
+$W'^{(5)}_{6,6}$ (they are different polynomials, both with the same bidegree).
 
-Образующие степени 12 ($W^{(12)}_{p,q}$, 10 штук, биградуировки $(18,9),\dots,(9,18)$) в соотношениях
-степеней $\leq 12$ не участвуют: на степени 12 они входят лишь в число свободных
-мономов $\mathrm{fm}(12)$ (по одному моному на каждую), но не в минимальные соотношения.
+The generators of degree 12 ($W^{(12)}_{p,q}$, 10 of them, with bidegrees $(18,9),\dots,(9,18)$) do not
+participate in relations of degree $\leq 12$: at degree 12 they enter only in the number of free
+monomials $\mathrm{fm}(12)$ (one monomial each), but not in the minimal relations.
 
 \medskip
-\noindent\textbf{Нормировка и верификация.} Каждое соотношение приведено к
-виду с НОД коэффициентов, равным 1, и положительным первым по порядку
-(лексикографическому по мономам) коэффициентом. Все 119 соотношений проверены
-точно над $\mathbb{Z}$: произведение образующих в каждом слагаемом раскрыто,
-коэффициенты при мономах просуммированы, результат тождественно равен нулю.
-Дополнительно на каждой степени $d \in \{4,\dots,12\}$ проверено
-$\dim\ker_d = \mathrm{fm}(d) - H_d$ (число свободных мономов минус значение
-ряда Гильберта), а число новых соотношений совпадает с таблицей
+\noindent\textbf{Normalization and verification.} Each relation is brought to
+the form with GCD of the coefficients equal to 1 and with the first
+(in the lexicographic monomial order) coefficient positive. All 119 relations are verified
+exactly over $\mathbb{Z}$: the product of generators in each term is expanded, the
+coefficients of monomials are summed, and the result is identically zero.
+Additionally, for each degree $d \in \{4,\dots,12\}$ it is verified that
+$\dim\ker_d = \mathrm{fm}(d) - H_d$ (number of free monomials minus the value of the
+Hilbert series), and the number of new relations agrees with the table
 $\mu_d\colon\ \mu_4=1,\ \mu_5=0,\ \mu_6=7,\ \mu_7=0,\ \mu_8=22,\ \mu_9=10,\ \mu_{10}=32,\ \mu_{11}=17,\ \mu_{12}=30$.
-Для $d=11,12$: $\mathrm{fm}(11)=4668$, $H_{11}=2963$, $\dim\ker_{11}=1705$;
-$\mathrm{fm}(12)=7942$ (с учётом 10 образующих $W^{(12)}$), $H_{12}=4538$,
-$\dim\ker_{12}=3404$. Соотношения степеней 11 и 12 вычислены в каждой
-биградуировочной клетке $(p,q)$ точно над $\mathbb{Q}$ и приведены по модулю
-идеала, порождённого соотношениями меньших степеней (приведённая ступенчатая
-форма относительно лексикографического порядка мономов); в каждой клетке
-построенные соотношения вместе с уже известными исчерпывают ядро.
-Здесь и ниже «cell $(p,q)$» --- биградуировка самого соотношения (сумма
-биградуировок образующих в любом его слагаемом).
+For $d=11,12$: $\mathrm{fm}(11)=4668$, $H_{11}=2963$, $\dim\ker_{11}=1705$;
+$\mathrm{fm}(12)=7942$ (taking into account 10 generators $W^{(12)}$), $H_{12}=4538$,
+$\dim\ker_{12}=3404$. The relations of degrees 11 and 12 are computed in each
+bidegree cell $(p,q)$ exactly over $\mathbb{Q}$ and reduced modulo
+the ideal generated by relations of lower degrees (reduced row echelon
+form with respect to the lexicographic monomial order); in each cell
+the constructed relations together with the already known ones exhaust the kernel.
+Here and below, ``cell $(p,q)$'' means the bidegree of the relation itself (the sum of
+bidegrees of the generators in any of its terms).
 
-\section*{Степень 4 ($\mu_4 = 1$)}
+\section*{Degree 4 ($\mu_4 = 1$)}
 
 \begin{itemize}
 \item cell $(5,5)$: $3\,g\,K_{25} - n\,K_{34} + m\,K_{43} - 3\,h\,K_{52}$.
 \end{itemize}
 
-\section*{Степень 5 ($\mu_5 = 0$)}
+\section*{Degree 5 ($\mu_5 = 0$)}
 
-Новых соотношений нет.
+No new relations.
 
-\section*{Степень 6 ($\mu_6 = 7$)}
+\section*{Degree 6 ($\mu_6 = 7$)}
 
 \begin{itemize}
 \item cell $(8,8)$: $27\,g\,g\,h\,K_{25} - 9\,g\,n\,m\,K_{25} - 9\,g\,n\,h\,K_{34} + 3\,g\,m\,m\,K_{34} + n\,n\,n\,K_{25} + n\,n\,m\,K_{34} + 3\,n\,n\,h\,K_{43} - 2\,n\,m\,m\,K_{43} + m\,m\,m\,K_{52} + Q\,Q$.
@@ -113,11 +104,11 @@ $\dim\ker_{12}=3404$. Соотношения степеней 11 и 12 вычи�
 \item cell $(6,9)$: $4\,n\,W^{(5)}_{4,8} - 8\,m\,W^{(5)}_{5,7} + h\,W^{(5)}_{6,6} - Q\,K_{25}$.
 \end{itemize}
 
-\section*{Степень 7 ($\mu_7 = 0$)}
+\section*{Degree 7 ($\mu_7 = 0$)}
 
-Новых соотношений нет.
+No new relations.
 
-\section*{Степень 8 ($\mu_8 = 22$)}
+\section*{Degree 8 ($\mu_8 = 22$)}
 
 \begin{itemize}
 \item cell $(12,8)$: $9\,g\,g\,m\,m\,J_3 - 9\,g\,g\,K_{43}\,K_{25} - 6\,g\,n\,n\,m\,J_3 + 9\,g\,n\,K_{52}\,K_{25} + 3\,g\,n\,K_{43}\,K_{34} - 6\,g\,m\,K_{52}\,K_{34} + n\,n\,n\,n\,J_3 - n\,n\,K_{52}\,K_{34} - n\,n\,K_{43}\,K_{43} + 4\,n\,m\,K_{52}\,K_{43} - 3\,m\,m\,K_{52}\,K_{52} - 12\,Q\,W^{(5)}_{8,4}$.
@@ -144,7 +135,7 @@ $\dim\ker_{12}=3404$. Соотношения степеней 11 и 12 вычи�
 \item cell $(7,12)$: $m\,W^{(7)}_{6,10} - 3\,h\,W^{(7)}_{7,9} - K_{34}\,W^{(5)}_{4,8} + 3\,K_{25}\,W^{(5)}_{5,7}$.
 \end{itemize}
 
-\section*{Степень 9 ($\mu_9 = 10$)}
+\section*{Degree 9 ($\mu_9 = 10$)}
 
 \begin{itemize}
 \item cell $(13,8)$: $18\,g\,m\,K_{52}\,J_3 + 3\,g\,W^{(8)}_{10,8} + 6\,n\,n\,K_{52}\,J_3 - 2\,n\,W^{(8)}_{11,7} + 3\,m\,W^{(8)}_{12,6} - 3\,K_{52}\,K_{52}\,K_{34} + K_{52}\,K_{43}\,K_{43}$.
@@ -159,7 +150,7 @@ $\dim\ker_{12}=3404$. Соотношения степеней 11 и 12 вычи�
 \item cell $(8,13)$: $3\,n\,W^{(8)}_{6,12} - 2\,m\,m\,K_{25}\,J_3 - 4\,m\,W^{(8)}_{7,11} + 3\,h\,W^{(8)}_{8,10} - 3\,K_{43}\,K_{25}\,K_{25} + K_{34}\,K_{34}\,K_{25}$.
 \end{itemize}
 
-\section*{Степень 10 ($\mu_{10} = 32$)}
+\section*{Degree 10 ($\mu_{10} = 32$)}
 
 \begin{itemize}
 \item cell $(12,12)$: $27\,g\,g\,h\,K_{25}\,J_3 - 3\,g\,n\,m\,K_{25}\,J_3 - 9\,g\,n\,h\,K_{34}\,J_3 + 24\,g\,m\,m\,m\,W^{(6)}_{6,6} - 24\,g\,m\,m\,K_{34}\,J_3 - 6\,g\,m\,W^{(8)}_{8,10} + 27\,g\,h\,W^{(8)}_{9,9} + 24\,n\,n\,n\,h\,W^{(6)}_{6,6} - 6\,n\,n\,n\,K_{25}\,J_3 - 16\,n\,n\,m\,m\,W^{(6)}_{6,6} + 15\,n\,n\,m\,K_{34}\,J_3 - 12\,n\,n\,h\,K_{43}\,J_3 + 2\,n\,n\,W^{(8)}_{8,10} - 2\,n\,m\,m\,K_{43}\,J_3 - 3\,n\,m\,W^{(8)}_{9,9} - 6\,n\,h\,W^{(8)}_{10,8} + 6\,m\,m\,m\,K_{52}\,J_3 + 2\,m\,m\,W^{(8)}_{10,8} + 24\,Q\,W^{(7)}_{8,8}$.
@@ -196,15 +187,15 @@ $\dim\ker_{12}=3404$. Соотношения степеней 11 и 12 вычи�
 \item cell $(13,10)$: $g\,Q\,W^{(6)}_{6,6} - g\,J_3\,W^{(5)}_{6,6} + 9\,g\,J_3\,W'^{(5)}_{6,6} + 2\,n\,J_3\,W^{(5)}_{7,5} - m\,J_3\,W^{(5)}_{8,4} + 3\,K_{52}\,W^{(7)}_{8,8} - 2\,K_{43}\,W^{(7)}_{9,7} + K_{34}\,W^{(7)}_{10,6}$.
 \end{itemize}
 
-\section*{Степень 11 ($\mu_{11} = 17$)}
+\section*{Degree 11 ($\mu_{11} = 17$)}
 
-Группа $\mathrm{GL}_2$, действующая на паре векторов $(w_1,w_2)$, переводит соотношения
-в соотношения; клетка $(p,q)$ степени $k$ имеет $\mathrm{GL}_2$-вес $(2p+q-3k,\ p+2q-3k)$.
-17 новых соотношений образуют три неприводимых мультиплета:
-$\mathrm{Sym}^5\otimes\det^2$ (6 соотношений) и $\mathrm{Sym}^3\otimes\det^3$ (4 соотношения)
-в клетках $p+q=25$, а также $\mathrm{Sym}^6\otimes\det^3$ (7 соотношений) в клетках $p+q=26$.
-Старшие векторы лежат в клетках $(15,10)$, $(14,11)$ и $(16,10)$ соответственно;
-в клетках $(14,11)$, $(13,12)$, $(12,13)$, $(11,14)$ соотношений по два.
+The group $\mathrm{GL}_2$ acting on the pair of vectors $(w_1,w_2)$ maps relations
+to relations; a cell $(p,q)$ of degree $k$ has $\mathrm{GL}_2$-weight $(2p+q-3k,\ p+2q-3k)$.
+The 17 new relations form three irreducible multiplets:
+$\mathrm{Sym}^5\otimes\det^2$ (6 relations) and $\mathrm{Sym}^3\otimes\det^3$ (4 relations)
+in the cells $p+q=25$, as well as $\mathrm{Sym}^6\otimes\det^3$ (7 relations) in the cells $p+q=26$.
+The highest weight vectors lie in the cells $(15,10)$, $(14,11)$ and $(16,10)$ respectively;
+in the cells $(14,11)$, $(13,12)$, $(12,13)$, $(11,14)$ there are two relations each.
 
 \begin{itemize}
 \item cell $(15,10)$: $9\,g\,g\,m\,J_3\,J_3 - 3\,g\,n\,n\,J_3\,J_3 - 24\,g\,m\,K_{52}\,W^{(6)}_{6,6} + 6\,g\,K_{52}\,K_{34}\,J_3 + 8\,n\,n\,K_{52}\,W^{(6)}_{6,6} - 12\,n\,K_{52}\,K_{43}\,J_3 - 6\,m\,K_{52}\,K_{52}\,J_3 - 3\,K_{52}\,W^{(8)}_{10,8} + 2\,K_{43}\,W^{(8)}_{11,7} - 3\,K_{34}\,W^{(8)}_{12,6}$.
@@ -226,13 +217,13 @@ $\mathrm{Sym}^5\otimes\det^2$ (6 соотношений) и $\mathrm{Sym}^3\otim
 \item cell $(10,16)$: $4\,m\,m\,J_3\,W^{(5)}_{4,8} - 24\,m\,h\,J_3\,W^{(5)}_{5,7} + 3\,h\,h\,J_3\,W^{(5)}_{6,6} - Q\,W^{(8)}_{6,12} + 12\,K_{43}\,K_{25}\,W^{(5)}_{4,8} - 4\,K_{34}\,K_{34}\,W^{(5)}_{4,8} - 2\,K_{25}\,K_{25}\,W^{(5)}_{6,6} + 24\,K_{25}\,K_{25}\,W'^{(5)}_{6,6}$.
 \end{itemize}
 
-\section*{Степень 12 ($\mu_{12} = 30$)}
+\section*{Degree 12 ($\mu_{12} = 30$)}
 
-Все 30 новых соотношений лежат в клетках $p+q=28$ и образуют мультиплеты
+All 30 new relations lie in the cells $p+q=28$ and form multiplets
 $\mathrm{Sym}^8\otimes\det^2$ (9), $\mathrm{Sym}^6\otimes\det^3$ (7), $\mathrm{Sym}^4\otimes\det^4$
-(два, по 5), $\mathrm{Sym}^2\otimes\det^5$ (3) и $\det^6$ (1). Кратности в клетках
-$(18,10),(17,11),\dots,(10,18)$ равны $1,2,4,5,6,5,4,2,1$. Соотношения степени 12 содержат лишь
-произведения образующих степеней $\leq 8$; образующие $W^{(12)}$ в них не входят.
+(two, of 5 each), $\mathrm{Sym}^2\otimes\det^5$ (3) and $\det^6$ (1). The multiplicities in the cells
+$(18,10),(17,11),\dots,(10,18)$ are $1,2,4,5,6,5,4,2,1$. Relations of degree 12 contain only
+products of generators of degrees $\leq 8$; the generators $W^{(12)}$ do not enter them.
 
 \begin{itemize}
 \item cell $(18,10)$: $12\,g\,g\,K_{52}\,K_{34}\,J_3 - 3\,g\,g\,K_{43}\,K_{43}\,J_3 - 10\,g\,n\,K_{52}\,K_{43}\,J_3 + 2\,g\,K_{43}\,W^{(8)}_{11,7} - 6\,g\,K_{34}\,W^{(8)}_{12,6} + 9\,n\,n\,K_{52}\,K_{52}\,J_3 - 2\,n\,K_{52}\,W^{(8)}_{11,7} + 2\,n\,K_{43}\,W^{(8)}_{12,6} - 6\,K_{52}\,K_{52}\,K_{52}\,K_{34} + 2\,K_{52}\,K_{52}\,K_{43}\,K_{43} - 96\,W^{(5)}_{8,4}\,W^{(7)}_{10,6}$.
