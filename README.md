@@ -63,4 +63,4 @@ $$
 (g, h, n-m, K_{52}+K_{25}, J_3, W_6, W_{8,12,6}+W_{8,6,12}, W_{12,10,17}+K_{25}^4+(m+n)^{12})
 $$
 
-**Link:** [Preprint](https://zenodo.org/records/24284862)
+**Link:** [Preprint](https://zenodo.org/records/24969023)
